@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Daily Bite | Restaurant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">The Daily Bite</div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#about">Our Story</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Fresh. Local. Delicious.</h1>
+            <p>Experience artisanal dining in the heart of the city.</p>
+            <a href="#menu" class="btn">View Our Menu</a>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu-section">
+        <h2>From Our Kitchen</h2>
+        <div class="menu-grid">
+            <div class="menu-item">
+                <h3>Truffle Fries</h3>
+                <p>Crispy hand-cut potatoes tossed in white truffle oil and parmesan.</p>
+                <span class="price">$12</span>
+            </div>
+            <div class="menu-item">
+                <h3>The Signature Burger</h3>
+                <p>Grass-fed beef, aged cheddar, brioche bun, house sauce.</p>
+                <span class="price">$18</span>
+            </div>
+            <div class="menu-item">
+                <h3>Wild Mushroom Risotto</h3>
+                <p>Arborio rice, creamy local mushroom blend, fresh herbs.</p>
+                <span class="price">$22</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <h2>Find Us</h2>
+        <div class="contact-container">
+            <div class="contact-info">
+                <h3>Hours & Location</h3>
+                <p>📍 123 Flavor Street, Foodville</p>
+                <p>🕒 Mon - Sun: 11:00 AM - 10:00 PM</p>
+                <p>📞 (555) 123-4567</p>
+            </div>
+            <form class="contact-form" id="bookingForm">
+                <h3>Reserve a Table</h3>
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Email Address" required>
+                <input type="number" placeholder="Number of Guests" required>
+                <button type="submit" class="btn">Book Now</button>
+            </form>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
